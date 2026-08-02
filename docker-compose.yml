@@ -1,0 +1,19 @@
+services:
+  redis-db:
+    image: redis:alpine
+    container_name: golink-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  web-app:
+    build: .
+    container_name: golink-app
+    ports:
+      - "8080:8080"
+    depends_on:
+      - redis-db
+
+volumes:
+  redis_data: 
