@@ -48,7 +48,7 @@ GoLink — это учебный сервис сокращения URL, напи
 Склонируйте репозиторий:
 
 ```bash
-  git clone https://link-to-project
+git clone https://link-to-project
 ```
 
 Выполните команду в корне проекта:
@@ -66,7 +66,7 @@ docker-compose up -d
 Остановка:
 
 ```bash
-  docker-compose down
+docker-compose down
 ```
 
 ## Использование
@@ -74,9 +74,9 @@ docker-compose up -d
 #### Создание короткой ссылки
 
 ```bash
-  curl -X POST http://localhost:8080/shorten \
-    -H "Content-Type: application/json" \
-    -d '{"url":"https://github.com"}'
+curl -X POST http://localhost:8080/shorten \
+  -H "Content-Type: application/json" \
+  -d '{"url":"https://github.com"}'
 ```
 
 Ответ:
@@ -87,7 +87,7 @@ docker-compose up -d
 #### Получение списка всех ссылок
 
 ```bash
-  curl http://localhost:8080/links
+curl http://localhost:8080/links
 ```
 
 Ответ:
@@ -105,7 +105,7 @@ docker-compose up -d
 Перейдите в браузере по адресу:
 
 ```text
-  http://localhost:8080/3097fc
+http://localhost:8080/3097fc
 ```
 Будет выполнен редирект на оригинальный URL.
 
