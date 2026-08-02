@@ -48,7 +48,7 @@ GoLink — это учебный сервис сокращения URL, напи
 Склонируйте репозиторий:
 
 ```bash
-git clone https://link-to-project
+git clone https://github.com/sttquo/golink
 ```
 
 Выполните команду в корне проекта:
